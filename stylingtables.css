@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(red, green, blue);
+}
+table{
+    width: 100%;
+    border:1px solid black;
+    margin:auto;
+    padding:auto;
+    border-collapse: collapse;
+}
+tr,td,th{
+    border:1px solid black;
+    padding: auto;
+    transition:hover 0.5s;
+    
+}
+td:hover{
+    background-color: lightgreen;
+     transform:scale(1.2);
+}
+th:hover{
+    background-color: lightblue;
+}
+tr:hover{
+    background-color: lightyellow;
+}
+
+

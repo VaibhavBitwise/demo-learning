@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascript in body tag</title>
+</head>
+<body>
+    <script>
+    var name="john";
+    let age=25;
+    const country = "India"
+    console.log("Name: "+ name)
+    </script>
+    <script> 
+        document.write("hello from Body tag")
+    </script>
+    <script>
+        let marks=75;
+        if(marks>=50){
+            console.log("you passed");
+        }
+        else if(marks>=60){
+            console.log("you failed");
+        }
+        else{
+            console.log(" aur janab kya karte ho ")
+        }
+    </script>
+    <script>
+        let Day=3;
+        switch(Day){
+            case 1:
+                return "Monday";
+                break;
+            case 2:
+                console.log("tuesday")
+                break;
+            case 3:
+                console.log("wednesday")
+                break;
+            default:
+                console.log("invalid day")
+        
+        }
+    </script>
+    <script>
+        for(let i=1;i<=5;i++){
+            if(i==3){
+                break
+                //continue 
+            }
+            console.log(i)
+        }
+    </script>
+    <script>
+        let i =1;
+        while(i<=5){
+            console.log("Count: " +i);
+            i++
+             // increment to avoid infinte loops
+        }
+    </script>
+    <script>
+        let j=1;
+        do{
+            console.log("Number:"+j);
+            j++;
+        }while(j<=5);// will run even if condition is false
+    </script>
+    <script>
+        for (let i=1;i<=3;i++){
+            for (let j=1;j<=2;j++){
+                console.log("i="+i+",j="+j)
+            }
+        }
+    </script>
+    <script>
+        let square=(x)=> {return(x*x)};
+        let greet=(name)=> {return name};
+        console.log("the Square of x is:" +square(5) );
+        console.log ("Hello: "+ greet("Swaty"));
+    </script>
+    <script>
+        function areaofcircle(r){
+            return 3.14*r*r;
+        }
+        console.log("Area of Circle with radius: " + 7 + " is: " + areaofcircle(7));
+    </script>
+</body>
+</html>
+
+//onmouseover="this.style.backgroundColor='yellow'" onmouseout="this.style.backgroundColor='white'"
+//onmouseout="this.style.backgroundColor='white'

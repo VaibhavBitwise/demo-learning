@@ -1,0 +1,120 @@
+<!-- client side execution: runs inside the users browser no need for a server.
+ dynamic typing ; dont need to declare variable types explicitly.
+ let person={name:"john",age:25};
+ button.onclick=function(){alert("button clicked");};
+ interpreted language
+ cross platform
+ lighweight and fast
+ web development , mobile apps , server -side development ,game development , desktop apps , machine learning
+  loaded before the webpage content is displayed.
+  the document.write() function executes while the page is loading.
+  it directly writes text into the html document.
+  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Webpage</title>
+    <img src="doggy.png" alt="Logo" id="logo">
+    <script src="external.js"></script>
+    <script>
+        document.write("Hello this message is written by javascript inside the body.")
+    </script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f0f0f0;
+            color: #000000;
+            
+        .header {
+            background-color: #000000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+        .nav {
+            background-color: #000000;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .container a {
+            background-color: white;
+            margin:5px;
+            padding:5px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        
+        }
+        .container b{
+            background-color: #d3d3d3;
+            margin:20px;
+            padding:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        
+        }
+        .footer {
+            background-color: #000000;
+            color: white;
+            text-align: center;
+            padding: 5px;
+            position:relative;
+            width: 100%;
+            bottom: 0;
+        }
+        #logo{
+            position:absolute;
+            top:20px;
+            left:10px;
+            width:70px;
+            height:70px;
+        }
+        .button-container{
+           display:flex;
+           justify-content: center;
+           gap:10px;
+        }
+    
+        
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Welcome to My Webpage</h1>
+    </div>
+    <div class:"button-container">
+        <button type="submit">Submit</button>
+        <button onclick="showMessage()">click me </button>
+        <button type="reset">Reset</button>
+        <button type="button">Click Me</button>
+        </div>
+    <div class="container">
+        <h2>About This Page</h2>
+        <p>This is a simple webpage to demonstrate styling and linking.</p>
+        <p><a href="http://www.example.com">Visit Example.com</a></p>
+    </div>
+   
+    <div class="footer">
+        <p>&copy; 2024 My Webpage</p>
+    </div>
+    <h2 id="text">welcome!</h2>
+    <script>
+        document.getElementById("text").style.color="blue";
+    </script>
+   
+</body>
+</html>

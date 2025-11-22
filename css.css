@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(red, green, blue);
+}
+h1{
+    background-color: black;
+    color:white;
+    text-align:center;
+    text-decoration:dotted;
+    text-transform: lowercase;
+
+
+}
+div{background-color: aqua;
+    color: aquamarine;
+    text-align: center;
+    font-size: large;
+    font-weight: 100;
+    font-style: italic;
+
+
+}
